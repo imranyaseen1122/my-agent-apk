@@ -1,0 +1,50 @@
+{
+  "packageId": "app.vercel.my_agent_chi_eight.twa",
+  "host": "my-agent-chi-eight.vercel.app",
+  "name": "My Agent",
+  "launcherName": "My Agent",
+  "display": "standalone",
+  "themeColor": "#0A1F44",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://my-agent-chi-eight.vercel.app/logo-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "/home/hatch/workspace/my-agent-apk/android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "unknown",
+  "webManifestUrl": "https://my-agent-chi-eight.vercel.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://my-agent-chi-eight.vercel.app/",
+  "minSdkVersion": 21,
+  "orientation": "default",
+  "fingerprints": [
+    {
+      "value": "A0:53:3B:E4:3C:85:4F:54:50:66:4E:52:34:3B:73:42:D5:BC:95:02:A0:87:DC:76:54:E9:CD:A7:5C:D6:E5:25"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [],
+  "appVersion": "1"
+}
