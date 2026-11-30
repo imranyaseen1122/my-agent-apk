@@ -39,7 +39,7 @@ jobs:
           KEYSTORE_FILE: ${{ github.workspace }}/android.keystore
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS: android
-          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: ./gradlew assembleRelease bundleRelease --stacktrace
 
       - name: Upload APK
